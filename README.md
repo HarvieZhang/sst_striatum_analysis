@@ -1,7 +1,5 @@
 ﻿# SST Analysis
 
-Author: Haowei
-
 ## Overview
 This project contains Jupyter notebooks for widefield SST stimulation and fentanyl-session signal analysis from TIFF frame sequences.
 
